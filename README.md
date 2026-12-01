@@ -1,6 +1,6 @@
 # Qazi Shazil Qureshi
 
-Junior AI Prompt Engineer at RMAAC Pakistan. I design, test and refine prompts for LLM tools, and build RAG chatbots and n8n automations in Python.
+AI Prompt Engineer at Markalytics (RMAAC Group). I design, test and refine prompts for LLM tools, and build RAG chatbots and n8n automations in Python.
 
 BSc Information Engineering Technology, National Skills University, Islamabad (2023–2027).
 

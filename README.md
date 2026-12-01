@@ -1,21 +1,29 @@
+# Qazi Shazil Qureshi
 
+Junior AI Prompt Engineer at RMAAC Pakistan. I design, test and refine prompts for LLM tools, and build RAG chatbots and n8n automations in Python.
 
-# 💫 About Me:
-🔭 I’m currently working on<br>An Artificial Intelligence project focused on real-world problem solving, data analysis, and smart decision-making systems.<br><br>👯 I’m looking to collaborate on<br>AI, Machine Learning, Web Development, and innovative tech projects that combine software engineering with intelligent systems.<br><br>🤝 I’m looking for help with<br>Improving AI model performance, data preprocessing techniques, and deploying AI solutions into real applications.<br><br>🌱 I’m currently learning<br>Artificial Intelligence, Machine Learning, Data Science, and advanced programming concepts as part of my IET degree.<br><br>💬 Ask me about<br>AI basics, Machine Learning concepts, web development (HTML, CSS, JavaScript, PHP, Laravel), databases, and student tech projects.<br><br>⚡ Fun fact<br>I enjoy turning complex technical concepts into simple, easy-to-understand solutions—and I love learning by building projects 🚀
+BSc Information Engineering Technology, National Skills University, Islamabad (2023–2027).
 
+## What I build
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/shazil) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/qazi-shazil-qureshi-95a075294) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:shazilqureshi618@gmail.com) 
+| Project | What it does | Stack |
+|---|---|---|
+| [realestate-chatbot](https://github.com/Shazil-Qureshi/realestate-chatbot) | Customer-support chatbot that answers from company documents, cites its sources and hands real enquiries to a human | FastAPI, Gemini, ChromaDB, n8n, Docker |
+| [AI-Email-Filtering-Automation](https://github.com/Shazil-Qureshi/AI-Email-Filtering-Automation) | Gmail triage workflow with alerts to Discord and Telegram | n8n, Gemini |
+| [Document RAG Chatbot Dashboard](https://github.com/Shazil-Qureshi/DevSynt-Task-05-Document-RAG-Chatbot-Dashboard) | Question answering over uploaded documents | Python, RAG |
+| [AI Email Triage RAG Assistant](https://github.com/Shazil-Qureshi/DevSynt-Task-06-AI-Email-Triage-RAG-Assistant) | Email triage and drafted responses using RAG | Python, RAG |
+| [devsynt-autogram-engine](https://github.com/Shazil-Qureshi/devsynt-autogram-engine) | Google Drive to captioned social posts | n8n, Supabase, LLM |
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white)
+## Final-year project
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Shazil-Qureshi&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Shazil-Qureshi&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Shazil-Qureshi&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+**SentinelX – AI-Powered Fraud Detection System for Mobile Banking** (two-person team). Phishing URL, SMS phishing, device anomaly and behavioural fraud detection using XGBoost, DistilBERT, LSTM and Isolation Forest, with a Flutter app and FastAPI backend. Code not yet public.
 
----
-[![](https://visitcount.itsvg.in/api?id=Shazil-Qureshi&icon=0&color=0)](https://visitcount.itsvg.in)
+## Skills
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+**AI:** Prompt Engineering, RAG, LLMs, NLP, Machine Learning  
+**Languages:** Python, JavaScript, Dart, Kotlin  
+**Tools:** FastAPI, n8n, Flutter, PyTorch, scikit-learn, MySQL, MongoDB, Git
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/qazi-shazil-qureshi-95a075294/)
